@@ -1,11 +1,11 @@
 {
   "drivers": {
-    "fear_greed": 5,
-    "news": 51,
-    "social": 41,
-    "price_action": 29,
-    "on_chain": 51,
-    "liquidity": 51
+    "fear_greed": 6,
+    "news": 45,
+    "social": 37,
+    "price_action": 43,
+    "on_chain": 54,
+    "liquidity": 59
   },
-  "timestamp": "2026-12-15T06:21:13.666717"
+  "timestamp": "2026-12-16T02:33:25.408543"
 }

@@ -1,18 +1,6 @@
 {
   "points": [
     {
-      "timestamp": "2026-10-22T00:30:15.168739",
-      "total": 52,
-      "drivers": {
-        "fear_greed": 68,
-        "news": 45,
-        "social": 44,
-        "price_action": 54,
-        "on_chain": 43,
-        "liquidity": 55
-      }
-    },
-    {
       "timestamp": "2026-10-22T05:52:18.762598",
       "total": 53,
       "drivers": {
@@ -2398,6 +2386,18 @@
         "price_action": 59,
         "on_chain": 52,
         "liquidity": 43
+      }
+    },
+    {
+      "timestamp": "2026-12-20T02:12:21.480349",
+      "total": 42,
+      "drivers": {
+        "fear_greed": 13,
+        "news": 55,
+        "social": 50,
+        "price_action": 48,
+        "on_chain": 54,
+        "liquidity": 39
       }
     }
   ]

@@ -2,10 +2,10 @@
   "drivers": {
     "fear_greed": 19,
     "news": 50,
-    "social": 40,
-    "price_action": 40,
-    "on_chain": 43,
-    "liquidity": 52
+    "social": 37,
+    "price_action": 46,
+    "on_chain": 46,
+    "liquidity": 46
   },
-  "timestamp": "2027-01-01T07:29:18.906570"
+  "timestamp": "2027-01-01T15:59:22.766770"
 }

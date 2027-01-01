@@ -1,7 +1,7 @@
 {
-  "timestamp": "2027-01-01T00:07:42.643048",
+  "timestamp": "2027-01-01T07:29:18.906558",
   "total": {
-    "value": 43
+    "value": 40
   },
   "drivers": {
     "fear_greed": {
@@ -11,34 +11,34 @@
     },
     "news": {
       "label": "News Sentiment",
-      "value": 47,
-      "delta": -7
+      "value": 50,
+      "delta": 3
     },
     "social": {
       "label": "Social Buzz",
-      "value": 44,
-      "delta": -5
+      "value": 40,
+      "delta": -4
     },
     "price_action": {
       "label": "Price Action",
-      "value": 46,
-      "delta": -8
+      "value": 40,
+      "delta": -6
     },
     "on_chain": {
       "label": "On-chain Activity",
-      "value": 46,
-      "delta": -1
+      "value": 43,
+      "delta": -3
     },
     "liquidity": {
       "label": "Liquidity",
-      "value": 60,
-      "delta": 0
+      "value": 52,
+      "delta": -8
     }
   },
-  "value": 43,
+  "value": 40,
   "fear_greed": 19,
-  "news_sentiment": 47,
-  "price_sentiment": 46,
-  "price_change_24h": -1.20504,
-  "liquidity_sentiment": 60
+  "news_sentiment": 50,
+  "price_sentiment": 40,
+  "price_change_24h": -3.36003,
+  "liquidity_sentiment": 52
 }
